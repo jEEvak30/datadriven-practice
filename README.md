@@ -1,2 +1,17 @@
-# datadriven-practice
-Scored data engineering practice from datadriven.io
+# sure_ridge_8248's data engineering practice
+
+Scored work from [DataDriven](https://datadriven.io/u/sure_ridge_8248), committed here as it is scored. Each folder holds the work exactly as submitted and the report it earned.
+
+<!-- datadriven:index:start -->
+
+## Practice
+
+| Problem | Domain | Difficulty | Solved |
+|---|---|---|---|
+| [One Rung Down](./practice/sql/one-rung-down) | SQL | Medium | 2026-12-30 |
+
+<!-- datadriven:index:end -->
+
+---
+
+Synced by [DataDriven](https://datadriven.io). Solve a problem there and it lands here.
