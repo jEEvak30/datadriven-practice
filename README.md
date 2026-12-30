@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sure_ridge_8248), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-30 |
 | [Portrait of the Ordinary](./practice/python/portrait-of-the-ordinary) | Python | Easy | 2026-12-30 |
 | [One Rung Down](./practice/sql/one-rung-down) | SQL | Medium | 2026-12-30 |
 
