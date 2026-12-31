@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sure_ridge_8248), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Selling Where Nobody Lives](./practice/sql/selling-where-nobody-lives) | SQL | Medium | 2026-12-31 |
 | [The Longest Wait](./practice/sql/the-longest-wait) | SQL | Easy | 2026-12-30 |
 | [While Supplies Last](./practice/sql/while-supplies-last) | SQL | Medium | 2026-12-30 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-30 |
