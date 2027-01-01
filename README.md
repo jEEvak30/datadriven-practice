@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/sure_ridge_8248), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Where the Week Begins](./practice/python/where-the-week-begins) | Python | Hard | 2027-01-01 |
 | [North of the Line](./practice/sql/north-of-the-line) | SQL | Medium | 2027-01-01 |
 | [Running Tab](./practice/sql/running-tab) | SQL | Hard | 2026-12-31 |
 | [A Cut Above](./practice/sql/a-cut-above) | SQL | Easy | 2026-12-31 |
